@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b2jlj6adexspy"]
+
+[ext_resource type="Texture2D" uid="uid://dou51bxadnvr7" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Tv/Bunker_PresentationRoom_Tv(baked)_BaseColor.png" id="1_x3plj"]
+[ext_resource type="Texture2D" uid="uid://cbvfodcho6g0m" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Tv/Bunker_PresentationRoom_Tv(baked)_AmbientOcclusion.png" id="2_2xlh5"]
+[ext_resource type="Texture2D" uid="uid://buxx32ttk00vn" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Tv/Bunker_PresentationRoom_Tv(baked)_Metallic.png" id="3_eq807"]
+[ext_resource type="Texture2D" uid="uid://crshpkqrhbydm" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Tv/Bunker_PresentationRoom_Tv(baked)_Normal.png" id="4_s2bxk"]
+[ext_resource type="Texture2D" uid="uid://dikxpcldy2dmw" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Tv/Bunker_PresentationRoom_Tv(baked)_Roughness.png" id="5_lxwr8"]
+
+[resource]
+resource_name = "Bunker_PresentationRoom_Tv(baked)"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_x3plj")
+metallic = 1.0
+metallic_texture = ExtResource("3_eq807")
+roughness_texture = ExtResource("5_lxwr8")
+emission_enabled = true
+normal_enabled = true
+normal_scale = 0.0
+normal_texture = ExtResource("4_s2bxk")
+ao_enabled = true
+ao_texture = ExtResource("2_2xlh5")

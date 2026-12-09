@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://i5sn4axo0pnm"]
+
+[ext_resource type="Texture2D" uid="uid://cuc2snkfn4nfq" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Armory/Locker/Bunker_Armory_Locker(Baked)_BaseColor.png" id="1_y2ofl"]
+[ext_resource type="Texture2D" uid="uid://b8vf3k8dk0um8" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Armory/Locker/Bunker_Armory_Locker(Baked)_AmbientOcclusion.png" id="2_uykyr"]
+[ext_resource type="Texture2D" uid="uid://3nfoy0nckhs6" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Armory/Locker/Bunker_Armory_Locker(Baked)_Metallic.png" id="3_lqsiq"]
+[ext_resource type="Texture2D" uid="uid://b0usxw3kmg7ej" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Armory/Locker/Bunker_Armory_Locker(Baked)_Normal.png" id="4_aaj1o"]
+[ext_resource type="Texture2D" uid="uid://cl1uow2b0bgf2" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Armory/Locker/Bunker_Armory_Locker(Baked)_Roughness.png" id="5_ahffx"]
+
+[resource]
+resource_name = "Bunker_Armory_Locker(Baked)"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_y2ofl")
+metallic = 0.65
+metallic_texture = ExtResource("3_lqsiq")
+roughness_texture = ExtResource("5_ahffx")
+emission_enabled = true
+normal_enabled = true
+normal_texture = ExtResource("4_aaj1o")
+ao_texture = ExtResource("2_uykyr")

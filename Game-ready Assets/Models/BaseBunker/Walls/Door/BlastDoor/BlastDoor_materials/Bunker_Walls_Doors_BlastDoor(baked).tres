@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dplnqnoe7ndsb"]
+
+[ext_resource type="Texture2D" uid="uid://j4l4i80sttw6" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/BlastDoor/Bunker_Walls_Doors_BlastDoor_BaseColor.png" id="1_ygab5"]
+[ext_resource type="Texture2D" uid="uid://cfh2hc0wor3qx" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/BlastDoor/Bunker_Walls_Doors_BlastDoor_AmbientOcclusion.png" id="2_cnell"]
+[ext_resource type="Texture2D" uid="uid://dd7bey3nauygg" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/BlastDoor/Bunker_Walls_Doors_BlastDoor_Metallic.png" id="3_2u04c"]
+[ext_resource type="Texture2D" uid="uid://m0vte7uobdo2" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/BlastDoor/Bunker_Walls_Doors_BlastDoor_Normal.png" id="4_cenay"]
+[ext_resource type="Texture2D" uid="uid://by2bpnt3pydr0" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/BlastDoor/Bunker_Walls_Doors_BlastDoor_Roughness.png" id="5_0fc4s"]
+
+[resource]
+resource_name = "Bunker_Walls_Doors_BlastDoor(baked)"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_ygab5")
+metallic = 1.0
+metallic_texture = ExtResource("3_2u04c")
+roughness_texture = ExtResource("5_0fc4s")
+emission_enabled = true
+normal_enabled = true
+normal_scale = 0.0
+normal_texture = ExtResource("4_cenay")
+ao_enabled = true
+ao_texture = ExtResource("2_cnell")

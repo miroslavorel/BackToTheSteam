@@ -11,13 +11,17 @@ config_version=5
 [application]
 
 config/name="BackToTheSteam"
-config/features=PackedStringArray("4.7", "Forward Plus")
+config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/mesh_editor/plugin.cfg", "res://addons/pbr_models_inserter/plugin.cfg")
 
 [physics]
 

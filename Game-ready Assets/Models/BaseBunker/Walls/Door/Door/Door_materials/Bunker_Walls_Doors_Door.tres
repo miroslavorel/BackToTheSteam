@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bxrtl41brsv3q"]
+
+[ext_resource type="Texture2D" uid="uid://dqnso67pu72rv" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/Door/Bunker_Walls_Doors_Door_BaseColor.png" id="1_im4ls"]
+[ext_resource type="Texture2D" uid="uid://dmnb5t8r2l67x" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/Door/Bunker_Walls_Doors_Door_AmbientOcclusion.png" id="2_nlyfu"]
+[ext_resource type="Texture2D" uid="uid://cc6w4h1dog0e" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/Door/Bunker_Walls_Doors_Door_Metallic.png" id="3_yfj4n"]
+[ext_resource type="Texture2D" uid="uid://ck7fb1los7cxs" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/Door/Bunker_Walls_Doors_Door_Normal.png" id="4_x1d14"]
+[ext_resource type="Texture2D" uid="uid://smrcapba4vyi" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/Door/Bunker_Walls_Doors_Door_Roughness.png" id="5_xpvk5"]
+
+[resource]
+resource_name = "Bunker_Walls_Doors_Door"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_im4ls")
+metallic = 1.0
+metallic_texture = ExtResource("3_yfj4n")
+roughness_texture = ExtResource("5_xpvk5")
+emission_enabled = true
+normal_enabled = true
+normal_texture = ExtResource("4_x1d14")
+ao_enabled = true
+ao_light_affect = 0.05
+ao_texture = ExtResource("2_nlyfu")

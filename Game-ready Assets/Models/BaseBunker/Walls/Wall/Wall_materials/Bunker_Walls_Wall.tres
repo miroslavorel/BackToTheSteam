@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://banenoo1fk1g6"]
+
+[ext_resource type="Texture2D" uid="uid://c3t3o76g5r1yv" path="res://Game-ready Assets/Models/BaseBunker/Walls/Wall/Bunker_Walls_Wall_BaseColor.png" id="1_tfdc3"]
+[ext_resource type="Texture2D" uid="uid://0vxssav4ght2" path="res://Game-ready Assets/Models/BaseBunker/Walls/Wall/Bunker_Walls_Wall_Metallic.png" id="2_ocxo7"]
+[ext_resource type="Texture2D" uid="uid://cfymv0e8ps8yn" path="res://Game-ready Assets/Models/BaseBunker/Walls/Wall/Bunker_Walls_Wall_Normal.png" id="3_etg1u"]
+[ext_resource type="Texture2D" uid="uid://dktvr34h8b52c" path="res://Game-ready Assets/Models/BaseBunker/Walls/Wall/Bunker_Walls_Wall_Roughness.png" id="4_6owqx"]
+
+[resource]
+resource_name = "Bunker_Walls_Wall"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_tfdc3")
+metallic = 1.0
+metallic_specular = 0.15
+metallic_texture = ExtResource("2_ocxo7")
+roughness_texture = ExtResource("4_6owqx")
+emission_enabled = true
+normal_enabled = true
+normal_scale = 0.6
+normal_texture = ExtResource("3_etg1u")

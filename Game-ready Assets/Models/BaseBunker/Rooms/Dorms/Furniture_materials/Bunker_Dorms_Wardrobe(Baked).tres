@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ch326ga6xdyrb"]
+
+[ext_resource type="Texture2D" uid="uid://m2bsy1mvfrig" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Dorms/Furniture_12.png" id="1_i1trw"]
+[ext_resource type="Texture2D" uid="uid://c0vjbdu5xgkjk" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Dorms/Table/Bunker_Dorms_Table(Baked)_AmbientOcclusion.png" id="2_gqpn4"]
+[ext_resource type="Texture2D" uid="uid://brmtfkcl5toxo" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Dorms/Table/Bunker_Dorms_Table(Baked)_Metallic.png" id="3_krsvq"]
+[ext_resource type="Texture2D" uid="uid://cjldp8w5tkqrb" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Dorms/Table/Bunker_Dorms_Table(Baked)_Normal.png" id="4_fta4q"]
+[ext_resource type="Texture2D" uid="uid://ds4weu70aeoy3" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Dorms/Table/Bunker_Dorms_Table(Baked)_Roughness.png" id="5_frvj6"]
+
+[resource]
+resource_name = "Bunker_Dorms_Wardrobe(Baked)"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_i1trw")
+metallic = 1.0
+metallic_texture = ExtResource("3_krsvq")
+roughness_texture = ExtResource("5_frvj6")
+emission_enabled = true
+normal_enabled = true
+normal_scale = 0.0
+normal_texture = ExtResource("4_fta4q")
+ao_texture = ExtResource("2_gqpn4")

@@ -1,0 +1,43 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bo4wbniu58ij3"
+path="res://.godot/imported/Pult_3.png-a034f038eac5561a103e405c2f8ce2fa.ctex"
+metadata={
+"vram_texture": false
+}
+generator_parameters={
+"md5": "ba943367a3aca6bd465f1879f53e6c50"
+}
+
+[deps]
+
+source_file="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/pult/Pult_3.png"
+dest_files=["res://.godot/imported/Pult_3.png-a034f038eac5561a103e405c2f8ce2fa.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

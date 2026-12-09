@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bc84wqfovk51k"]
+
+[ext_resource type="Texture2D" uid="uid://cfyidb5j3kfbw" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Chair/Bunker_Cafeteria_Chair(Baked)_BaseColor.png" id="1_ddc7l"]
+[ext_resource type="Texture2D" uid="uid://ppfvolo50jlg" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Chair/Bunker_Cafeteria_Chair(Baked)_AmbientOcclusion.png" id="2_3h4kk"]
+[ext_resource type="Texture2D" uid="uid://nxflxvox586y" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Chair/Bunker_Cafeteria_Chair(Baked)_Metallic.png" id="3_dvorm"]
+[ext_resource type="Texture2D" uid="uid://b4off1mwdnjwf" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Chair/Bunker_Cafeteria_Chair(Baked)_Normal.png" id="4_oxds8"]
+[ext_resource type="Texture2D" uid="uid://l7wv7o8oquac" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Chair/Bunker_Cafeteria_Chair(Baked)_Roughness.png" id="5_8vlti"]
+
+[resource]
+resource_name = "Bunker_Cafeteria_Chair(Baked)"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_ddc7l")
+metallic = 1.0
+metallic_texture = ExtResource("3_dvorm")
+roughness_texture = ExtResource("5_8vlti")
+emission_enabled = true
+normal_enabled = true
+normal_scale = 0.2
+normal_texture = ExtResource("4_oxds8")
+ao_texture = ExtResource("2_3h4kk")

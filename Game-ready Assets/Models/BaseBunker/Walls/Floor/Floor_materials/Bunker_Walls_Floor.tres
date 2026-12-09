@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dykrg4bc0n6yx"]
+
+[ext_resource type="Texture2D" uid="uid://djbrxm0o7lge1" path="res://Game-ready Assets/Models/BaseBunker/Walls/Floor/Bunker_Walls_Floor_BaseColor.png" id="1_dutmh"]
+[ext_resource type="Texture2D" uid="uid://qb82xtqkj5jc" path="res://Game-ready Assets/Models/BaseBunker/Walls/Floor/Bunker_Walls_Floor_AmbientOcclusion.png" id="2_n1jlm"]
+[ext_resource type="Texture2D" uid="uid://ccmpddvurs6q7" path="res://Game-ready Assets/Models/BaseBunker/Walls/Floor/Bunker_Walls_Floor_Normal.png" id="3_vx0h3"]
+[ext_resource type="Texture2D" uid="uid://bbk2qbyjoefg1" path="res://Game-ready Assets/Models/BaseBunker/Walls/Floor/Bunker_Walls_Floor_Roughness.png" id="4_ksfv2"]
+
+[resource]
+resource_name = "Bunker_Walls_Floor"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_dutmh")
+roughness_texture = ExtResource("4_ksfv2")
+emission_enabled = true
+normal_enabled = true
+normal_texture = ExtResource("3_vx0h3")
+ao_enabled = true
+ao_texture = ExtResource("2_n1jlm")

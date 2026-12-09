@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://tu44u8fkqfxf"]
+
+[ext_resource type="Texture2D" uid="uid://c1eelly5vyq8j" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Table/Atlas_BaseColor.png" id="1_6527c"]
+[ext_resource type="Texture2D" uid="uid://3tmknguc851x" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Table/Atlas_AmbientOcclusion.png" id="2_ahegc"]
+[ext_resource type="Texture2D" uid="uid://ln3lhotmbnr1" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Table/Atlas_Metallic.png" id="3_qwl8y"]
+[ext_resource type="Texture2D" uid="uid://1gs4a07va313" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Table/Atlas_Normal.png" id="4_gvcvj"]
+[ext_resource type="Texture2D" uid="uid://bcm1f16yhg5kr" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Table/Atlas_Roughness.png" id="5_x45fp"]
+
+[resource]
+resource_name = "Bunker_PresenationRoom_Table(baked)"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_6527c")
+metallic = 1.0
+metallic_texture = ExtResource("3_qwl8y")
+roughness_texture = ExtResource("5_x45fp")
+emission_enabled = true
+normal_enabled = true
+normal_scale = 0.0
+normal_texture = ExtResource("4_gvcvj")
+ao_enabled = true
+ao_texture = ExtResource("2_ahegc")

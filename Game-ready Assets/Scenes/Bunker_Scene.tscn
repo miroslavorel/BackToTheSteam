@@ -1,0 +1,258 @@
+[gd_scene format=3 uid="uid://cfsvxjrmbgwyi"]
+
+[ext_resource type="PackedScene" uid="uid://co8jgsnu8y4mi" path="res://Game-ready Assets/Models/BaseBunker/Walls/Wall/Wall.fbx" id="1_gys6b"]
+[ext_resource type="Material" uid="uid://banenoo1fk1g6" path="res://Game-ready Assets/Models/BaseBunker/Walls/Wall/Wall_materials/Bunker_Walls_Wall.tres" id="2_1y1fh"]
+[ext_resource type="PackedScene" uid="uid://bfs2ctbu0nms0" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/pult/Pult.fbx" id="3_k2qkg"]
+[ext_resource type="PackedScene" uid="uid://csuvne37wi8bj" path="res://Game-ready Assets/Models/BaseBunker/Walls/Floor/Floor.fbx" id="3_n3f4n"]
+[ext_resource type="Material" uid="uid://dykrg4bc0n6yx" path="res://Game-ready Assets/Models/BaseBunker/Walls/Floor/Floor_materials/Bunker_Walls_Floor.tres" id="4_01a4x"]
+[ext_resource type="Material" uid="uid://cryr060c6jvhf" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/pult/Pult_materials/Bunker_Cafeteria_Pult(Baked).tres" id="4_ikc74"]
+[ext_resource type="PackedScene" uid="uid://rofaldoeqj46" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/BlastDoor/BlastDoor.fbx" id="5_0vy1f"]
+[ext_resource type="PackedScene" uid="uid://bmyhmgwbwxwii" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Chair/Chair.fbx" id="5_8iwep"]
+[ext_resource type="Material" uid="uid://dum40v7kbjl5j" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Chair/Chair_materials/Bunker_PresentationRoom_Chair(bakedV2).tres" id="6_aasm2"]
+[ext_resource type="Material" uid="uid://dplnqnoe7ndsb" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/BlastDoor/BlastDoor_materials/Bunker_Walls_Doors_BlastDoor(baked).tres" id="6_pxd6k"]
+[ext_resource type="PackedScene" uid="uid://cw1ewjgjo26hv" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/Door/Door.fbx" id="7_ianfn"]
+[ext_resource type="Material" uid="uid://bxrtl41brsv3q" path="res://Game-ready Assets/Models/BaseBunker/Walls/Door/Door/Door_materials/Bunker_Walls_Doors_Door.tres" id="8_xeckd"]
+[ext_resource type="PackedScene" uid="uid://28rorehsc6pg" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Armory/Locker/Locker.fbx" id="9_twc8w"]
+[ext_resource type="Material" uid="uid://i5sn4axo0pnm" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Armory/Locker/Locker_materials/Bunker_Armory_Locker(Baked).tres" id="10_v17dh"]
+[ext_resource type="PackedScene" uid="uid://bgmxmtc64kcoj" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Chair/Chair.fbx" id="11_2cnrf"]
+[ext_resource type="Material" uid="uid://bc84wqfovk51k" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Chair/Chair_materials/Bunker_Cafeteria_Chair(Baked).tres" id="12_3oxh3"]
+[ext_resource type="PackedScene" uid="uid://c4jghamna7xdc" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Table/Table.fbx" id="15_qdtfs"]
+[ext_resource type="Material" uid="uid://oqa6humnxmf2" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Table/Table_materials/Bunker_Cafeteria_Table(Baked).tres" id="16_rlv1j"]
+[ext_resource type="PackedScene" uid="uid://dup3m588y24y8" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Dorms/Furniture.fbx" id="17_dko6k"]
+[ext_resource type="Material" uid="uid://dejafub6f02ee" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Dorms/Furniture_materials/Bunker_Dorms_Bed(Baked).tres" id="18_n4h8y"]
+[ext_resource type="Material" uid="uid://ckqcl7ey37aho" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Dorms/Furniture_materials/Bunker_Dorms_Table(Baked).tres" id="19_8iwep"]
+[ext_resource type="Material" uid="uid://ch326ga6xdyrb" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Dorms/Furniture_materials/Bunker_Dorms_Wardrobe(Baked).tres" id="20_aasm2"]
+[ext_resource type="PackedScene" uid="uid://d4ep6vhm3s8bp" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Table/Table.fbx" id="23_bucaa"]
+[ext_resource type="Material" uid="uid://tu44u8fkqfxf" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Table/Table_materials/Bunker_PresenationRoom_Table(baked).tres" id="24_3jg83"]
+[ext_resource type="PackedScene" uid="uid://bre1pdncfuwu7" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Tv/Tv.fbx" id="25_nqy71"]
+[ext_resource type="Material" uid="uid://b2jlj6adexspy" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Tv/Tv_materials/Bunker_PresentationRoom_Tv(baked).tres" id="26_lmg6v"]
+
+[node name="Node3D" type="Node3D" unique_id=971275626]
+
+[node name="Wall" parent="." unique_id=923415551 instance=ExtResource("1_gys6b")]
+
+[node name="Wall_002" parent="Wall" index="0" unique_id=1184940330]
+surface_material_override/0 = ExtResource("2_1y1fh")
+
+[node name="Pult" parent="Wall" unique_id=114428431 instance=ExtResource("3_k2qkg")]
+
+[node name="Pult" parent="Wall/Pult" index="0" unique_id=91652985]
+surface_material_override/0 = ExtResource("4_ikc74")
+
+[node name="Chair" parent="Wall" unique_id=1512041779 instance=ExtResource("5_8iwep")]
+
+[node name="OfficeChair" parent="Wall/Chair" index="0" unique_id=292824301]
+surface_material_override/0 = ExtResource("6_aasm2")
+
+[node name="Floor" parent="." unique_id=189779375 instance=ExtResource("3_n3f4n")]
+
+[node name="Floor_002" parent="Floor" index="0" unique_id=1082864726]
+surface_material_override/0 = ExtResource("4_01a4x")
+
+[node name="BlastDoor" parent="." unique_id=1050335186 instance=ExtResource("5_0vy1f")]
+
+[node name="BunkerDoor(baked)" parent="BlastDoor" index="0" unique_id=1459465565]
+surface_material_override/0 = ExtResource("6_pxd6k")
+
+[node name="BunkerDoor_Inside_002" parent="BlastDoor/BunkerDoor(baked)" index="0" unique_id=1855667907]
+surface_material_override/0 = ExtResource("6_pxd6k")
+
+[node name="BunkerDoor(baked)_001" parent="BlastDoor" index="1" unique_id=1351082273]
+surface_material_override/0 = ExtResource("6_pxd6k")
+
+[node name="BunkerDoor_Inside_004" parent="BlastDoor/BunkerDoor(baked)_001" index="0" unique_id=1327837822]
+transform = Transform3D(1.0000005, 2.4074124e-35, -5.0487104e-29, -1.8055593e-35, 1.0000005, -2.842171e-14, 1.009742e-28, 2.842171e-14, 1.0000005, -0.0010754112, -0.005062863, 0.018076887)
+surface_material_override/0 = ExtResource("6_pxd6k")
+
+[node name="BunkerDoor(baked)_002" parent="BlastDoor" index="2" unique_id=1112438333]
+surface_material_override/0 = ExtResource("6_pxd6k")
+
+[node name="BunkerDoor_Inside_005" parent="BlastDoor/BunkerDoor(baked)_002" index="0" unique_id=777356720]
+surface_material_override/0 = ExtResource("6_pxd6k")
+
+[node name="Door" parent="." unique_id=2015467842 instance=ExtResource("7_ianfn")]
+
+[node name="Door(Classic)_003" parent="Door" index="0" unique_id=1491329379]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_003" parent="Door/Door(Classic)_003" index="0" unique_id=316399461]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(Classic)_006" parent="Door" index="1" unique_id=1245008113]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_006" parent="Door/Door(Classic)_006" index="0" unique_id=65642506]
+transform = Transform3D(-1.1920926e-07, -0.9999999, 0, 0.9999999, -1.1920926e-07, 0, 0, -3.3881318e-21, 1, 0.00073476136, -0.004782915, 0.019576766)
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(Classic)_007" parent="Door" index="2" unique_id=1087336998]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_007" parent="Door/Door(Classic)_007" index="0" unique_id=1924076494]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(Classic)_008" parent="Door" index="3" unique_id=1509405426]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_008" parent="Door/Door(Classic)_008" index="0" unique_id=382959807]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(Classic)_010" parent="Door" index="4" unique_id=972099861]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_010" parent="Door/Door(Classic)_010" index="0" unique_id=1071757340]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(Classic)_011" parent="Door" index="5" unique_id=1489693557]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_011" parent="Door/Door(Classic)_011" index="0" unique_id=761629703]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(Classic)_012" parent="Door" index="6" unique_id=185142808]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_012" parent="Door/Door(Classic)_012" index="0" unique_id=1082787788]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(Classic)_013" parent="Door" index="7" unique_id=1706480936]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_013" parent="Door/Door(Classic)_013" index="0" unique_id=820313040]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(Classic)_014" parent="Door" index="8" unique_id=1921998949]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_014" parent="Door/Door(Classic)_014" index="0" unique_id=2098845183]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(Classic)_015" parent="Door" index="9" unique_id=190327969]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_015" parent="Door/Door(Classic)_015" index="0" unique_id=73381219]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(Classic)_016" parent="Door" index="10" unique_id=1426829639]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Door(inner)_016" parent="Door/Door(Classic)_016" index="0" unique_id=2132753581]
+surface_material_override/0 = ExtResource("8_xeckd")
+
+[node name="Locker" parent="." unique_id=1055404048 instance=ExtResource("9_twc8w")]
+
+[node name="Locker_002" parent="Locker" index="0" unique_id=127842910]
+surface_material_override/0 = ExtResource("10_v17dh")
+
+[node name="Locker_004" parent="Locker" index="1" unique_id=597002919]
+surface_material_override/0 = ExtResource("10_v17dh")
+
+[node name="Locker_005" parent="Locker" index="2" unique_id=1336794921]
+surface_material_override/0 = ExtResource("10_v17dh")
+
+[node name="Chair" parent="." unique_id=25060655 instance=ExtResource("11_2cnrf")]
+
+[node name="Chair_004" parent="Chair" index="0" unique_id=1521326769]
+surface_material_override/0 = ExtResource("12_3oxh3")
+
+[node name="Table" parent="." unique_id=515575409 instance=ExtResource("15_qdtfs")]
+
+[node name="Table" parent="Table" index="0" unique_id=433808789]
+surface_material_override/0 = ExtResource("16_rlv1j")
+
+[node name="Furniture" parent="." unique_id=1805305358 instance=ExtResource("17_dko6k")]
+
+[node name="Bed_baked_001" parent="Furniture" index="0" unique_id=1219865025]
+surface_material_override/0 = ExtResource("18_n4h8y")
+
+[node name="Bed_baked_003" parent="Furniture" index="1" unique_id=1449814094]
+surface_material_override/0 = ExtResource("18_n4h8y")
+
+[node name="Bed_baked_004" parent="Furniture" index="2" unique_id=303023368]
+surface_material_override/0 = ExtResource("18_n4h8y")
+
+[node name="Bed_baked_005" parent="Furniture" index="3" unique_id=543921931]
+surface_material_override/0 = ExtResource("18_n4h8y")
+
+[node name="Bed_baked_006" parent="Furniture" index="4" unique_id=16557388]
+surface_material_override/0 = ExtResource("18_n4h8y")
+
+[node name="Bed_baked_007" parent="Furniture" index="5" unique_id=1538376248]
+surface_material_override/0 = ExtResource("18_n4h8y")
+
+[node name="Bed_baked_008" parent="Furniture" index="6" unique_id=2127902182]
+surface_material_override/0 = ExtResource("18_n4h8y")
+
+[node name="Bed_baked_009" parent="Furniture" index="7" unique_id=407713936]
+surface_material_override/0 = ExtResource("18_n4h8y")
+
+[node name="Table_006" parent="Furniture" index="16" unique_id=207406018]
+surface_material_override/0 = ExtResource("19_8iwep")
+
+[node name="Table_007" parent="Furniture" index="17" unique_id=2123478218]
+surface_material_override/0 = ExtResource("19_8iwep")
+
+[node name="Table_008" parent="Furniture" index="18" unique_id=1596237124]
+surface_material_override/0 = ExtResource("19_8iwep")
+
+[node name="Table_009" parent="Furniture" index="19" unique_id=297861767]
+surface_material_override/0 = ExtResource("19_8iwep")
+
+[node name="Table_010" parent="Furniture" index="20" unique_id=2131357830]
+surface_material_override/0 = ExtResource("19_8iwep")
+
+[node name="Table_011" parent="Furniture" index="21" unique_id=1050088261]
+surface_material_override/0 = ExtResource("19_8iwep")
+
+[node name="Table_012" parent="Furniture" index="22" unique_id=270950707]
+surface_material_override/0 = ExtResource("19_8iwep")
+
+[node name="Table_013" parent="Furniture" index="23" unique_id=850116513]
+surface_material_override/0 = ExtResource("19_8iwep")
+
+[node name="Wardrobe_002" parent="Furniture" index="24" unique_id=146001878]
+surface_material_override/0 = ExtResource("20_aasm2")
+
+[node name="Wardrobe_003" parent="Furniture" index="25" unique_id=506280566]
+surface_material_override/0 = ExtResource("20_aasm2")
+
+[node name="Wardrobe_004" parent="Furniture" index="26" unique_id=1646969242]
+surface_material_override/0 = ExtResource("20_aasm2")
+
+[node name="Wardrobe_005" parent="Furniture" index="27" unique_id=1718974803]
+surface_material_override/0 = ExtResource("20_aasm2")
+
+[node name="Wardrobe_006" parent="Furniture" index="28" unique_id=1950342570]
+surface_material_override/0 = ExtResource("20_aasm2")
+
+[node name="Wardrobe_007" parent="Furniture" index="29" unique_id=255401704]
+surface_material_override/0 = ExtResource("20_aasm2")
+
+[node name="Wardrobe_008" parent="Furniture" index="30" unique_id=785409744]
+surface_material_override/0 = ExtResource("20_aasm2")
+
+[node name="Wardrobe_009" parent="Furniture" index="31" unique_id=1277404203]
+surface_material_override/0 = ExtResource("20_aasm2")
+
+[node name="Table2" parent="." unique_id=1911092496 instance=ExtResource("23_bucaa")]
+
+[node name="Table" parent="Table2" index="0" unique_id=889547035]
+surface_material_override/0 = ExtResource("24_3jg83")
+
+[node name="Tv" parent="." unique_id=1282064412 instance=ExtResource("25_nqy71")]
+
+[node name="Tv" parent="Tv" index="0" unique_id=1477269433]
+surface_material_override/0 = ExtResource("26_lmg6v")
+
+[editable path="Wall"]
+[editable path="Wall/Pult"]
+[editable path="Wall/Chair"]
+[editable path="Floor"]
+[editable path="BlastDoor"]
+[editable path="Door"]
+[editable path="Locker"]
+[editable path="Chair"]
+[editable path="Table"]
+[editable path="Furniture"]
+[editable path="Table2"]
+[editable path="Tv"]

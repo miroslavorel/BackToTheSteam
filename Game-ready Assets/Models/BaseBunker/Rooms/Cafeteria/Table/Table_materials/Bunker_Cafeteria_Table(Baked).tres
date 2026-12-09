@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://oqa6humnxmf2"]
+
+[ext_resource type="Texture2D" uid="uid://cdhfmslk55tmq" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Table/Bunker_Cafeteria_Table(Baked)_Metallic.png" id="3_6gx2g"]
+[ext_resource type="Texture2D" uid="uid://jdxsbmdyycdx" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Table/Bunker_Cafeteria_Table(Baked)_Normal.png" id="4_cye84"]
+[ext_resource type="Texture2D" uid="uid://cm1ptgffe0ml1" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Cafeteria/Table/Bunker_Cafeteria_Table(Baked)_Roughness.png" id="5_k5olf"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vv6px"]
+load_path = "res://.godot/imported/Bunker_Cafeteria_Table(Baked)_BaseColor.png-3b2851fd5f743ef6fa15932141a73fde.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_cqik1"]
+load_path = "res://.godot/imported/Bunker_Cafeteria_Table(Baked)_AmbientOcclusion.png-1f48b257f8531dc664b05c668cffee35.s3tc.ctex"
+
+[resource]
+resource_name = "Bunker_Cafeteria_Table(Baked)"
+vertex_color_use_as_albedo = true
+albedo_texture = SubResource("CompressedTexture2D_vv6px")
+metallic = 1.0
+metallic_texture = ExtResource("3_6gx2g")
+roughness_texture = ExtResource("5_k5olf")
+normal_enabled = true
+normal_texture = ExtResource("4_cye84")
+ao_texture = SubResource("CompressedTexture2D_cqik1")
