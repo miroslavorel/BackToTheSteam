@@ -6,6 +6,8 @@ extends EditorInspectorPlugin
 const MeshEditorPanel := preload("mesh_editor_panel.gd")
 
 var undo_redo: EditorUndoRedoManager
+## The Mesh Editor EditorPlugin (handles picking materials in the 3D view).
+var editor_plugin: EditorPlugin
 
 
 func _can_handle(object: Object) -> bool:
@@ -20,5 +22,5 @@ func _can_handle(object: Object) -> bool:
 
 func _parse_begin(object: Object) -> void:
 	var panel := MeshEditorPanel.new()
-	panel.setup(object as Node3D, undo_redo)
+	panel.setup(object as Node3D, undo_redo, editor_plugin)
 	add_custom_control(panel)

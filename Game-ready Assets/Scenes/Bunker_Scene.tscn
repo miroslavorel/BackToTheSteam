@@ -186,6 +186,9 @@ surface_material_override/0 = ExtResource("18_n4h8y")
 [node name="Bed_baked_009" parent="Furniture" index="7" unique_id=407713936]
 surface_material_override/0 = ExtResource("18_n4h8y")
 
+[node name="Chair_005" parent="Furniture" index="8" unique_id=1546386540]
+surface_material_override/0 = ExtResource("12_3oxh3")
+
 [node name="Table_006" parent="Furniture" index="16" unique_id=207406018]
 surface_material_override/0 = ExtResource("19_8iwep")
 

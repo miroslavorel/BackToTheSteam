@@ -31,11 +31,20 @@ var _meshes: Array[MeshInstance3D] = []
 ## surface == -1 means the mesh's material_override (which replaces all its surfaces).
 var _entries: Array = []
 var _rebuild_queued := false
+## The Mesh Editor EditorPlugin, which does the clicking/ray test in the 3D view.
+var _plugin: EditorPlugin
+## The material "Pick" button that is currently waiting for a click in the 3D view.
+var _pick_button: Button
+## Last message shown under the header (survives rebuilds).
+var _message := ""
+var _message_is_error := false
+var _message_label: Label
 
 
-func setup(node: Node3D, undo_redo: EditorUndoRedoManager) -> void:
+func setup(node: Node3D, undo_redo: EditorUndoRedoManager, plugin: EditorPlugin) -> void:
 	_node = node
 	_undo_redo = undo_redo
+	_plugin = plugin
 	# Refresh after Undo/Redo so the fields show the restored values.
 	_undo_redo.version_changed.connect(_queue_rebuild)
 
@@ -126,8 +135,19 @@ func _queue_rebuild() -> void:
 	_rebuild.call_deferred()
 
 
+func _exit_tree() -> void:
+	_stop_picking()
+
+
+func _stop_picking() -> void:
+	if _pick_button and _plugin and _plugin.is_picking(_pick_button):
+		_plugin.cancel_pick(_pick_button)
+	_pick_button = null
+
+
 func _rebuild() -> void:
 	_rebuild_queued = false
+	_stop_picking()
 	for child in get_children():
 		remove_child(child)
 		child.queue_free()
@@ -165,6 +185,26 @@ func _build_header() -> void:
 	refresh.tooltip_text = "Re-read the model (e.g. after changing materials elsewhere)."
 	refresh.pressed.connect(_rebuild)
 	row.add_child(refresh)
+
+	_message_label = Label.new()
+	_message_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_message_label.custom_minimum_size.x = 100
+	add_child(_message_label)
+	_show_message(_message, _message_is_error)
+
+
+## Updates the message under the header in place (no rebuild, so a running pick isn't cancelled).
+func _show_message(text: String, is_error := false) -> void:
+	_message = text
+	_message_is_error = is_error
+	if not is_instance_valid(_message_label):
+		return
+	_message_label.text = text
+	_message_label.visible = text != ""
+	if is_error:
+		_message_label.add_theme_color_override("font_color", get_theme_color(&"warning_color", &"Editor"))
+	else:
+		_message_label.add_theme_color_override("font_color", get_theme_color(&"accent_color", &"Editor"))
 
 
 func _build_renderer_section() -> void:
@@ -211,6 +251,7 @@ func _build_material_section(entry: Dictionary) -> void:
 	fold.tooltip_text = "%s, used by %d surface(s)" % [entry.material.get_class(), entry.targets.size()]
 	fold.folded = not _expanded.get(entry.name, false)
 	add_child(fold)
+	fold.add_title_bar_control(_make_pick_button(entry))
 
 	var body := VBoxContainer.new()
 	fold.add_child(body)
@@ -221,6 +262,42 @@ func _build_material_section(entry: Dictionary) -> void:
 		_expanded[entry.name] = not is_folded
 		if not is_folded and body.get_child_count() == 0:
 			_build_material_body(body, entry))
+
+
+## "Pick" button: click it, then click any model in the 3D view to use that model's material here.
+func _make_pick_button(entry: Dictionary) -> Button:
+	var button := Button.new()
+	button.text = "Pick"
+	button.icon = get_theme_icon(&"ColorPick", &"EditorIcons")
+	button.toggle_mode = true
+	button.flat = true
+	button.tooltip_text = "Switch material: click this, then click a model in the 3D view.\nThis material slot will use the same material as the surface you clicked.\nEsc or click again to cancel."
+	button.disabled = _plugin == null
+	button.toggled.connect(func(on: bool) -> void:
+		_stop_picking()  # also turns off another active Pick button
+		if not on:
+			return
+		_pick_button = button
+		_show_message("Click a model in the 3D view to use its material for '%s' (Esc to cancel)." % entry.name)
+		_plugin.start_pick(button, func(mat: Material, mesh: MeshInstance3D) -> void:
+			_on_material_picked(entry, button, mat, mesh)))
+	return button
+
+
+## Called by the plugin when the click happened (or with nulls when picking was cancelled).
+func _on_material_picked(entry: Dictionary, button: Button, mat: Material, mesh: MeshInstance3D) -> void:
+	if is_instance_valid(button):
+		button.set_pressed_no_signal(false)
+	if _pick_button == button:
+		_pick_button = null
+	if mat == null:
+		_show_message("")
+		return
+	if mat == entry.material:
+		_show_message("'%s' already uses that material." % entry.name)
+		return
+	_assign_material(entry, mat)
+	_show_message("'%s' now uses material '%s' from %s." % [entry.name, _material_name(mat, 0), mesh.name])
 
 
 func _build_material_body(body: VBoxContainer, entry: Dictionary) -> void:
@@ -427,6 +504,26 @@ func _set_mesh_props(props: Dictionary, action: String) -> void:
 	_add_editable_children_ops(_meshes, scene_root)
 	_undo_redo.commit_action()
 	_queue_rebuild()
+
+
+## Makes every surface of [param entry] use [param mat] (the same material, shared, not a copy).
+func _assign_material(entry: Dictionary, mat: Material) -> void:
+	var scene_root := EditorInterface.get_edited_scene_root()
+	_undo_redo.create_action("Mesh Editor: switch material %s" % entry.name, UndoRedo.MERGE_DISABLE, scene_root)
+	var nodes: Array[MeshInstance3D] = []
+	for target in entry.targets:
+		var mi: MeshInstance3D = target[0]
+		var surface: int = target[1]
+		if surface == -1:
+			_undo_redo.add_do_property(mi, "material_override", mat)
+			_undo_redo.add_undo_property(mi, "material_override", mi.material_override)
+		else:
+			_undo_redo.add_do_method(mi, "set_surface_override_material", surface, mat)
+			_undo_redo.add_undo_method(mi, "set_surface_override_material", surface,
+					mi.get_surface_override_material(surface))
+		nodes.append(mi)
+	_add_editable_children_ops(nodes, scene_root)
+	_undo_redo.commit_action()
 
 
 ## Gives every entry that still uses the imported model's material its own copy, assigned as
