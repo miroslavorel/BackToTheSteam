@@ -18,4 +18,5 @@ normal_enabled = true
 normal_scale = 0.0
 normal_texture = ExtResource("4_cenay")
 ao_enabled = true
+ao_light_affect = 1.0
 ao_texture = ExtResource("2_cnell")
