@@ -23,6 +23,10 @@ window/stretch/aspect="expand"
 
 enabled=PackedStringArray("res://addons/mesh_editor/plugin.cfg", "res://addons/pbr_models_inserter/plugin.cfg")
 
+[filesystem]
+
+import/blender/enabled=false
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
