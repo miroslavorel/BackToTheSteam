@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://nha162a2elsx"]
+
+[ext_resource type="Texture2D" uid="uid://qtwg71gviby0" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Labs/TimeMachine/Inside/TimeMachine_Inside(baked)_BaseColor.png" id="1_ygqpn"]
+[ext_resource type="Texture2D" uid="uid://bk5ftt4nxo8o0" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Labs/TimeMachine/Inside/TimeMachine_Inside(baked)_AmbientOcclusion.png" id="2_3ufkv"]
+[ext_resource type="Texture2D" uid="uid://bagkquemdr1kd" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Labs/TimeMachine/Inside/TimeMachine_Inside(baked)_Metallic.png" id="3_gk3cg"]
+[ext_resource type="Texture2D" uid="uid://lb8w7l76fpbp" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Labs/TimeMachine/Inside/TimeMachine_Inside(baked)_Normal.png" id="4_y2r0n"]
+[ext_resource type="Texture2D" uid="uid://chjb1wsf22q7f" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Labs/TimeMachine/Inside/TimeMachine_Inside(baked)_Roughness.png" id="5_33bp4"]
+
+[resource]
+resource_name = "TimeMachine_Inside(baked)"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_ygqpn")
+metallic = 1.0
+metallic_texture = ExtResource("3_gk3cg")
+roughness_texture = ExtResource("5_33bp4")
+emission_enabled = true
+normal_enabled = true
+normal_scale = 0.0
+normal_texture = ExtResource("4_y2r0n")
+ao_enabled = true
+ao_texture = ExtResource("2_3ufkv")

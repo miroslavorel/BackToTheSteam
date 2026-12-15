@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c38ac53lt0gl4"]
+
+[ext_resource type="Texture2D" uid="uid://b4ep4a1blstbb" path="res://Game-ready Assets/Models/BaseBunker/Walls/Lights/CeillingLights/Ceiling_Light(baked)_BaseColor.png" id="1_1wfay"]
+[ext_resource type="Texture2D" uid="uid://c4on1bbro7lp2" path="res://Game-ready Assets/Models/BaseBunker/Walls/Lights/CeillingLights/Ceiling_Light(baked)_AmbientOcclusion.png" id="2_ppbjx"]
+[ext_resource type="Texture2D" uid="uid://dud8q78o2604m" path="res://Game-ready Assets/Models/BaseBunker/Walls/Lights/CeillingLights/Ceiling_Light(baked)_Metallic.png" id="3_7dfn1"]
+[ext_resource type="Texture2D" uid="uid://b2tv4y8t10xgu" path="res://Game-ready Assets/Models/BaseBunker/Walls/Lights/CeillingLights/Ceiling_Light(baked)_Normal.png" id="4_xabue"]
+[ext_resource type="Texture2D" uid="uid://dovrt3knxs37y" path="res://Game-ready Assets/Models/BaseBunker/Walls/Lights/CeillingLights/Ceiling_Light(baked)_Roughness.png" id="5_4oxja"]
+
+[resource]
+resource_name = "Ceiling_Light(baked)"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_1wfay")
+metallic = 1.0
+metallic_texture = ExtResource("3_7dfn1")
+roughness_texture = ExtResource("5_4oxja")
+emission_enabled = true
+normal_enabled = true
+normal_scale = 0.0
+normal_texture = ExtResource("4_xabue")
+ao_enabled = true
+ao_texture = ExtResource("2_ppbjx")

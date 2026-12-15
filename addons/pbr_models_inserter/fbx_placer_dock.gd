@@ -320,6 +320,13 @@ func _load_model(path: String) -> void:
 	_path_edit.text = path
 	_place_button.disabled = true
 
+	# Check the import result first: loading a model whose import failed only adds more errors.
+	var import_problem := _find_import_problem(path)
+	if import_problem != "":
+		_rebuild_material_list()
+		_set_status(import_problem, true)
+		return
+
 	if not ResourceLoader.exists(path, "PackedScene"):
 		_rebuild_material_list()
 		_set_status("Could not load '%s' as a scene. Make sure Godot has imported it (check the Import dock)." % path, true)
@@ -339,6 +346,63 @@ func _load_model(path: String) -> void:
 	_rebuild_material_list()
 	_place_button.disabled = false
 	_set_status("Loaded %s — %d material(s)." % [path.get_file(), _entries.size()])
+
+
+## Returns a message if Godot failed to import [param path] (its imported scene file is missing),
+## or "" when the import looks fine.
+func _find_import_problem(path: String) -> String:
+	var import_cfg := ConfigFile.new()
+	if import_cfg.load(path + ".import") != OK:
+		return ""  # not imported yet / no import file: let the normal loading report it
+	var imported: String = import_cfg.get_value("remap", "path", "")
+	if imported == "" or FileAccess.file_exists(imported):
+		return ""
+
+	var message := "Godot could not import '%s' (see the Output panel for the importer's errors)." % path.get_file()
+	if path.get_extension().to_lower() == "fbx":
+		var unsupported := _fbx_unsupported_light_types(path)
+		if not unsupported.is_empty():
+			message += ("\n\nThis FBX contains %s light(s). Godot's FBX importer can't handle those, and one such light makes the whole import fail."
+					+ "\nFix it in Blender: either change those lights to Point/Spot, or untick 'Light' under Object Types in the FBX export settings and add the lights in Godot instead. Then re-export.") \
+					% " and ".join(unsupported)
+	return message
+
+
+## FBX light types Godot can't import that appear in [param path], e.g. ["Area"].
+## Reads the LightType values straight from a binary FBX file.
+func _fbx_unsupported_light_types(path: String) -> PackedStringArray:
+	var result := PackedStringArray()
+	var data := FileAccess.get_file_as_bytes(path)
+	if data.size() < 27 or data.slice(0, 18).get_string_from_ascii() != "Kaydara FBX Binary":
+		return result  # ASCII FBX or unreadable: can't tell
+	var key := "LightType".to_ascii_buffer()
+	var names := {3: "Area", 4: "Volume"}
+	var pos := _find_bytes(data, key, 0)
+	while pos != -1:
+		# Property layout after the name: S "enum", S "", S "", I <value>
+		var i := pos + key.size()
+		var ok := true
+		for _s in 3:
+			if i + 5 > data.size() or data[i] != 0x53:  # 'S'
+				ok = false
+				break
+			i += 5 + data.decode_u32(i + 1)
+		if ok and i + 5 <= data.size() and data[i] == 0x49:  # 'I'
+			var light_type := data.decode_s32(i + 1)
+			if names.has(light_type) and not result.has(names[light_type]):
+				result.append(names[light_type])
+		pos = _find_bytes(data, key, pos + key.size())
+	return result
+
+
+func _find_bytes(data: PackedByteArray, needle: PackedByteArray, from: int) -> int:
+	var first := needle[0]
+	var i := data.find(first, from)
+	while i != -1 and i + needle.size() <= data.size():
+		if data.slice(i, i + needle.size()) == needle:
+			return i
+		i = data.find(first, i + 1)
+	return -1
 
 
 ## Finds every unique material on every mesh surface of the model.

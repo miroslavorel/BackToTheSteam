@@ -26,226 +26,467 @@
 [ext_resource type="Material" uid="uid://tu44u8fkqfxf" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Table/Table_materials/Bunker_PresenationRoom_Table(baked).tres" id="24_3jg83"]
 [ext_resource type="PackedScene" uid="uid://bre1pdncfuwu7" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Tv/Tv.fbx" id="25_nqy71"]
 [ext_resource type="Material" uid="uid://b2jlj6adexspy" path="res://Game-ready Assets/Models/BaseBunker/Rooms/PresentationRoom/Tv/Tv_materials/Bunker_PresentationRoom_Tv(baked).tres" id="26_lmg6v"]
+[ext_resource type="PackedScene" uid="uid://cxxuh58n014p0" path="res://Game-ready Assets/Models/BaseBunker/Walls/Lights/CeillingLights/CeilingLights.fbx" id="27_um4er"]
+[ext_resource type="Material" uid="uid://c38ac53lt0gl4" path="res://Game-ready Assets/Models/BaseBunker/Walls/Lights/CeillingLights/CeilingLights_materials/Ceiling_Light(baked).tres" id="28_lgpgp"]
+[ext_resource type="PackedScene" uid="uid://bwpbr6var3pju" path="res://Game-ready Assets/Models/BaseBunker/Walls/Lights/WallLights/WallLights.fbx" id="29_uknbn"]
+[ext_resource type="Material" uid="uid://yml4x5ku7u27" path="res://Game-ready Assets/Models/BaseBunker/Walls/Lights/WallLights/WallLights_materials/Wall_Light(baked).tres" id="30_i1evu"]
+[ext_resource type="PackedScene" uid="uid://cersom4veo0mq" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Labs/TimeMachine/OuterPart/TimeMachine_OuterPart.fbx" id="31_k0cdd"]
+[ext_resource type="Material" uid="uid://3uqm4snguc3h" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Labs/TimeMachine/OuterPart/TimeMachine_OuterPart_materials/TimeMachine_OuterPart(baked).tres" id="32_fcsa5"]
+[ext_resource type="PackedScene" uid="uid://c6m3a7t4ppmk1" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Labs/TimeMachine/Inside/TimeMachine_Inside.fbx" id="33_ieywk"]
+[ext_resource type="Material" uid="uid://nha162a2elsx" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Labs/TimeMachine/Inside/TimeMachine_Inside_materials/TimeMachine_Inside(baked).tres" id="34_j81gr"]
+[ext_resource type="PackedScene" uid="uid://cscblexlao1l3" path="res://Game-ready Assets/Models/BaseBunker/Rooms/Labs/TimeMachine/Cable/TimeMachine_Cables.fbx" id="35_vyxd1"]
 
 [node name="Node3D" type="Node3D" unique_id=971275626]
 
 [node name="Wall" parent="." unique_id=923415551 instance=ExtResource("1_gys6b")]
 
-[node name="Wall_002" parent="Wall" index="0" unique_id=792816502]
+[node name="Wall_002" parent="Wall" index="0" unique_id=867409105]
 surface_material_override/0 = ExtResource("2_1y1fh")
 
 [node name="Pult" parent="Wall" unique_id=114428431 instance=ExtResource("3_k2qkg")]
 
-[node name="Pult" parent="Wall/Pult" index="0" unique_id=1974162812]
+[node name="Pult" parent="Wall/Pult" index="0" unique_id=2060510212]
 surface_material_override/0 = ExtResource("4_ikc74")
 
 [node name="Chair" parent="Wall" unique_id=1512041779 instance=ExtResource("5_8iwep")]
 
-[node name="OfficeChair" parent="Wall/Chair" index="0" unique_id=2002885716]
+[node name="OfficeChair" parent="Wall/Chair" index="0" unique_id=1460409948]
 surface_material_override/0 = ExtResource("6_aasm2")
 
 [node name="Floor" parent="." unique_id=189779375 instance=ExtResource("3_n3f4n")]
 
-[node name="Floor_002" parent="Floor" index="0" unique_id=1623116849]
+[node name="Floor_002" parent="Floor" index="0" unique_id=388155110]
 surface_material_override/0 = ExtResource("4_01a4x")
 
 [node name="BlastDoor" parent="." unique_id=1050335186 instance=ExtResource("5_0vy1f")]
 
-[node name="BunkerDoor(baked)" parent="BlastDoor" index="0" unique_id=802367995]
+[node name="BunkerDoor(baked)" parent="BlastDoor" index="0" unique_id=593793123]
 surface_material_override/0 = ExtResource("6_pxd6k")
 
-[node name="BunkerDoor_Inside_002" parent="BlastDoor/BunkerDoor(baked)" index="0" unique_id=1943809904]
+[node name="BunkerDoor_Inside_002" parent="BlastDoor/BunkerDoor(baked)" index="0" unique_id=1161879111]
 surface_material_override/0 = ExtResource("6_pxd6k")
 
-[node name="BunkerDoor(baked)_001" parent="BlastDoor" index="1" unique_id=1628338477]
+[node name="BunkerDoor(baked)_001" parent="BlastDoor" index="1" unique_id=784604486]
 surface_material_override/0 = ExtResource("6_pxd6k")
 
-[node name="BunkerDoor_Inside_004" parent="BlastDoor/BunkerDoor(baked)_001" index="0" unique_id=1061365572]
+[node name="BunkerDoor_Inside_004" parent="BlastDoor/BunkerDoor(baked)_001" index="0" unique_id=1233038060]
 transform = Transform3D(1.0000005, 2.4074124e-35, -5.0487104e-29, -1.8055593e-35, 1.0000005, -2.842171e-14, 1.009742e-28, 2.842171e-14, 1.0000005, -0.0010754112, -0.005062863, 0.018076887)
 surface_material_override/0 = ExtResource("6_pxd6k")
 
-[node name="BunkerDoor(baked)_002" parent="BlastDoor" index="2" unique_id=247990650]
+[node name="BunkerDoor(baked)_002" parent="BlastDoor" index="2" unique_id=1843439007]
 surface_material_override/0 = ExtResource("6_pxd6k")
 
-[node name="BunkerDoor_Inside_005" parent="BlastDoor/BunkerDoor(baked)_002" index="0" unique_id=1075434044]
+[node name="BunkerDoor_Inside_005" parent="BlastDoor/BunkerDoor(baked)_002" index="0" unique_id=2113597332]
 surface_material_override/0 = ExtResource("6_pxd6k")
 
 [node name="Door" parent="." unique_id=2015467842 instance=ExtResource("7_ianfn")]
 
-[node name="Door(Classic)_003" parent="Door" index="0" unique_id=573037687]
+[node name="Door(Classic)_003" parent="Door" index="0" unique_id=2036238698]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_003" parent="Door/Door(Classic)_003" index="0" unique_id=72105599]
+[node name="Door(inner)_003" parent="Door/Door(Classic)_003" index="0" unique_id=1122594098]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(Classic)_006" parent="Door" index="1" unique_id=1591791740]
+[node name="Door(Classic)_006" parent="Door" index="1" unique_id=1244826782]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_006" parent="Door/Door(Classic)_006" index="0" unique_id=1203534865]
+[node name="Door(inner)_006" parent="Door/Door(Classic)_006" index="0" unique_id=654597096]
 transform = Transform3D(-1.1920926e-07, -0.9999999, 0, 0.9999999, -1.1920926e-07, 0, 0, -3.3881318e-21, 1, 0.00073476136, -0.004782915, 0.019576766)
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(Classic)_007" parent="Door" index="2" unique_id=92598199]
+[node name="Door(Classic)_007" parent="Door" index="2" unique_id=504391652]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_007" parent="Door/Door(Classic)_007" index="0" unique_id=1096570920]
+[node name="Door(inner)_007" parent="Door/Door(Classic)_007" index="0" unique_id=1265095295]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(Classic)_008" parent="Door" index="3" unique_id=205761088]
+[node name="Door(Classic)_008" parent="Door" index="3" unique_id=1940964640]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_008" parent="Door/Door(Classic)_008" index="0" unique_id=720353865]
+[node name="Door(inner)_008" parent="Door/Door(Classic)_008" index="0" unique_id=1447667535]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(Classic)_010" parent="Door" index="4" unique_id=1215258336]
+[node name="Door(Classic)_010" parent="Door" index="4" unique_id=1657713631]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_010" parent="Door/Door(Classic)_010" index="0" unique_id=1383550282]
+[node name="Door(inner)_010" parent="Door/Door(Classic)_010" index="0" unique_id=1340507593]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(Classic)_011" parent="Door" index="5" unique_id=584518398]
+[node name="Door(Classic)_011" parent="Door" index="5" unique_id=775102467]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_011" parent="Door/Door(Classic)_011" index="0" unique_id=21149822]
+[node name="Door(inner)_011" parent="Door/Door(Classic)_011" index="0" unique_id=1485876853]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(Classic)_012" parent="Door" index="6" unique_id=550954673]
+[node name="Door(Classic)_012" parent="Door" index="6" unique_id=1359664399]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_012" parent="Door/Door(Classic)_012" index="0" unique_id=1302280474]
+[node name="Door(inner)_012" parent="Door/Door(Classic)_012" index="0" unique_id=1524011792]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(Classic)_013" parent="Door" index="7" unique_id=1263132085]
+[node name="Door(Classic)_013" parent="Door" index="7" unique_id=1504737013]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_013" parent="Door/Door(Classic)_013" index="0" unique_id=1366581184]
+[node name="Door(inner)_013" parent="Door/Door(Classic)_013" index="0" unique_id=1480695267]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(Classic)_014" parent="Door" index="8" unique_id=1659348405]
+[node name="Door(Classic)_014" parent="Door" index="8" unique_id=1871817773]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_014" parent="Door/Door(Classic)_014" index="0" unique_id=1626034855]
+[node name="Door(inner)_014" parent="Door/Door(Classic)_014" index="0" unique_id=906721887]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(Classic)_015" parent="Door" index="9" unique_id=80173947]
+[node name="Door(Classic)_015" parent="Door" index="9" unique_id=196966112]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_015" parent="Door/Door(Classic)_015" index="0" unique_id=574355300]
+[node name="Door(inner)_015" parent="Door/Door(Classic)_015" index="0" unique_id=603633293]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(Classic)_016" parent="Door" index="10" unique_id=95482279]
+[node name="Door(Classic)_016" parent="Door" index="10" unique_id=526929145]
 surface_material_override/0 = ExtResource("8_xeckd")
 
-[node name="Door(inner)_016" parent="Door/Door(Classic)_016" index="0" unique_id=487489833]
+[node name="Door(inner)_016" parent="Door/Door(Classic)_016" index="0" unique_id=450952045]
 surface_material_override/0 = ExtResource("8_xeckd")
 
 [node name="Locker" parent="." unique_id=1055404048 instance=ExtResource("9_twc8w")]
 
-[node name="Locker_002" parent="Locker" index="0" unique_id=425512609]
+[node name="Locker_002" parent="Locker" index="0" unique_id=1375256086]
 surface_material_override/0 = ExtResource("10_v17dh")
 
-[node name="Locker_004" parent="Locker" index="1" unique_id=1964835572]
+[node name="Locker_004" parent="Locker" index="1" unique_id=1228413085]
 surface_material_override/0 = ExtResource("10_v17dh")
 
-[node name="Locker_005" parent="Locker" index="2" unique_id=482526698]
+[node name="Locker_005" parent="Locker" index="2" unique_id=1887406008]
 surface_material_override/0 = ExtResource("10_v17dh")
 
 [node name="Chair" parent="." unique_id=25060655 instance=ExtResource("11_2cnrf")]
 
-[node name="Chair_004" parent="Chair" index="0" unique_id=693580142]
+[node name="Chair_004" parent="Chair" index="0" unique_id=1567304551]
 surface_material_override/0 = ExtResource("12_3oxh3")
 
 [node name="Table" parent="." unique_id=515575409 instance=ExtResource("15_qdtfs")]
 
-[node name="Table" parent="Table" index="0" unique_id=418368511]
+[node name="Table" parent="Table" index="0" unique_id=1755837805]
 surface_material_override/0 = ExtResource("16_rlv1j")
 
 [node name="Furniture" parent="." unique_id=1805305358 instance=ExtResource("17_dko6k")]
 
-[node name="Bed_baked_001" parent="Furniture" index="0" unique_id=1619595489]
+[node name="Bed_baked_001" parent="Furniture" index="0" unique_id=1576821532]
 surface_material_override/0 = ExtResource("18_n4h8y")
 
-[node name="Bed_baked_003" parent="Furniture" index="1" unique_id=625690075]
+[node name="Bed_baked_003" parent="Furniture" index="1" unique_id=1726100733]
 surface_material_override/0 = ExtResource("18_n4h8y")
 
-[node name="Bed_baked_004" parent="Furniture" index="2" unique_id=1740262372]
+[node name="Bed_baked_004" parent="Furniture" index="2" unique_id=1481887246]
 surface_material_override/0 = ExtResource("18_n4h8y")
 
-[node name="Bed_baked_005" parent="Furniture" index="3" unique_id=663885574]
+[node name="Bed_baked_005" parent="Furniture" index="3" unique_id=1273392350]
 surface_material_override/0 = ExtResource("18_n4h8y")
 
-[node name="Bed_baked_006" parent="Furniture" index="4" unique_id=1517761624]
+[node name="Bed_baked_006" parent="Furniture" index="4" unique_id=724200779]
 surface_material_override/0 = ExtResource("18_n4h8y")
 
-[node name="Bed_baked_007" parent="Furniture" index="5" unique_id=509711966]
+[node name="Bed_baked_007" parent="Furniture" index="5" unique_id=1564634270]
 surface_material_override/0 = ExtResource("18_n4h8y")
 
-[node name="Bed_baked_008" parent="Furniture" index="6" unique_id=922329372]
+[node name="Bed_baked_008" parent="Furniture" index="6" unique_id=971649108]
 surface_material_override/0 = ExtResource("18_n4h8y")
 
-[node name="Bed_baked_009" parent="Furniture" index="7" unique_id=469075685]
+[node name="Bed_baked_009" parent="Furniture" index="7" unique_id=1647022721]
 surface_material_override/0 = ExtResource("18_n4h8y")
 
-[node name="Chair_005" parent="Furniture" index="8" unique_id=1080306828]
+[node name="Chair_005" parent="Furniture" index="8" unique_id=372028609]
 surface_material_override/0 = ExtResource("12_3oxh3")
 
-[node name="Table_006" parent="Furniture" index="16" unique_id=747274568]
+[node name="Table_006" parent="Furniture" index="16" unique_id=1742111920]
 surface_material_override/0 = ExtResource("19_8iwep")
 
-[node name="Table_007" parent="Furniture" index="17" unique_id=1783495368]
+[node name="Table_007" parent="Furniture" index="17" unique_id=1450033554]
 surface_material_override/0 = ExtResource("19_8iwep")
 
-[node name="Table_008" parent="Furniture" index="18" unique_id=1176595721]
+[node name="Table_008" parent="Furniture" index="18" unique_id=1353534065]
 surface_material_override/0 = ExtResource("19_8iwep")
 
-[node name="Table_009" parent="Furniture" index="19" unique_id=1208024381]
+[node name="Table_009" parent="Furniture" index="19" unique_id=1836906515]
 surface_material_override/0 = ExtResource("19_8iwep")
 
-[node name="Table_010" parent="Furniture" index="20" unique_id=1161524074]
+[node name="Table_010" parent="Furniture" index="20" unique_id=1586031739]
 surface_material_override/0 = ExtResource("19_8iwep")
 
-[node name="Table_011" parent="Furniture" index="21" unique_id=697440630]
+[node name="Table_011" parent="Furniture" index="21" unique_id=2039551831]
 surface_material_override/0 = ExtResource("19_8iwep")
 
-[node name="Table_012" parent="Furniture" index="22" unique_id=1897708]
+[node name="Table_012" parent="Furniture" index="22" unique_id=2036191721]
 surface_material_override/0 = ExtResource("19_8iwep")
 
-[node name="Table_013" parent="Furniture" index="23" unique_id=1705868930]
+[node name="Table_013" parent="Furniture" index="23" unique_id=692709163]
 surface_material_override/0 = ExtResource("19_8iwep")
 
-[node name="Wardrobe_002" parent="Furniture" index="24" unique_id=1896967261]
+[node name="Wardrobe_002" parent="Furniture" index="24" unique_id=1239701901]
 surface_material_override/0 = ExtResource("20_aasm2")
 
-[node name="Wardrobe_003" parent="Furniture" index="25" unique_id=641660311]
+[node name="Wardrobe_003" parent="Furniture" index="25" unique_id=1387429150]
 surface_material_override/0 = ExtResource("20_aasm2")
 
-[node name="Wardrobe_004" parent="Furniture" index="26" unique_id=1769139517]
+[node name="Wardrobe_004" parent="Furniture" index="26" unique_id=264718216]
 surface_material_override/0 = ExtResource("20_aasm2")
 
-[node name="Wardrobe_005" parent="Furniture" index="27" unique_id=72067189]
+[node name="Wardrobe_005" parent="Furniture" index="27" unique_id=473195999]
 surface_material_override/0 = ExtResource("20_aasm2")
 
-[node name="Wardrobe_006" parent="Furniture" index="28" unique_id=1819452932]
+[node name="Wardrobe_006" parent="Furniture" index="28" unique_id=1891835890]
 surface_material_override/0 = ExtResource("20_aasm2")
 
-[node name="Wardrobe_007" parent="Furniture" index="29" unique_id=1019306879]
+[node name="Wardrobe_007" parent="Furniture" index="29" unique_id=1354470649]
 surface_material_override/0 = ExtResource("20_aasm2")
 
-[node name="Wardrobe_008" parent="Furniture" index="30" unique_id=692994299]
+[node name="Wardrobe_008" parent="Furniture" index="30" unique_id=1624770892]
 surface_material_override/0 = ExtResource("20_aasm2")
 
-[node name="Wardrobe_009" parent="Furniture" index="31" unique_id=882418125]
+[node name="Wardrobe_009" parent="Furniture" index="31" unique_id=877012528]
 surface_material_override/0 = ExtResource("20_aasm2")
 
 [node name="Table2" parent="." unique_id=1911092496 instance=ExtResource("23_bucaa")]
 
-[node name="Table" parent="Table2" index="0" unique_id=2134925831]
+[node name="Table" parent="Table2" index="0" unique_id=1956104775]
 surface_material_override/0 = ExtResource("24_3jg83")
 
 [node name="Tv" parent="." unique_id=1282064412 instance=ExtResource("25_nqy71")]
 
-[node name="Tv" parent="Tv" index="0" unique_id=1746019075]
+[node name="Tv" parent="Tv" index="0" unique_id=887067559]
 surface_material_override/0 = ExtResource("26_lmg6v")
+
+[node name="CeilingLights" parent="." unique_id=1954464265 instance=ExtResource("27_um4er")]
+
+[node name="CeilingLight_002" parent="CeilingLights" index="26" unique_id=1583351332]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_003" parent="CeilingLights" index="27" unique_id=96054776]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_004" parent="CeilingLights" index="28" unique_id=11526797]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_005" parent="CeilingLights" index="29" unique_id=520412020]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_006" parent="CeilingLights" index="30" unique_id=1133216530]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_007" parent="CeilingLights" index="31" unique_id=425530442]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_008" parent="CeilingLights" index="32" unique_id=818469633]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_009" parent="CeilingLights" index="33" unique_id=140350233]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_010" parent="CeilingLights" index="34" unique_id=181035120]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_011" parent="CeilingLights" index="35" unique_id=1712053426]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_012" parent="CeilingLights" index="36" unique_id=2089150749]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_013" parent="CeilingLights" index="37" unique_id=1816937729]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_014" parent="CeilingLights" index="38" unique_id=259718469]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_015" parent="CeilingLights" index="39" unique_id=2014140088]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_016" parent="CeilingLights" index="40" unique_id=1811745638]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_017" parent="CeilingLights" index="41" unique_id=1644874785]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_018" parent="CeilingLights" index="42" unique_id=1266553021]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_019" parent="CeilingLights" index="43" unique_id=1286676768]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_020" parent="CeilingLights" index="44" unique_id=2083937129]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_021" parent="CeilingLights" index="45" unique_id=388374539]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_022" parent="CeilingLights" index="46" unique_id=409049478]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_023" parent="CeilingLights" index="47" unique_id=519812776]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_024" parent="CeilingLights" index="48" unique_id=763374759]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_025" parent="CeilingLights" index="49" unique_id=1579323611]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_026" parent="CeilingLights" index="50" unique_id=2050754806]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="CeilingLight_027" parent="CeilingLights" index="51" unique_id=254809561]
+surface_material_override/0 = ExtResource("28_lgpgp")
+
+[node name="WallLights" parent="." unique_id=1123731964 instance=ExtResource("29_uknbn")]
+
+[node name="WallLight_002" parent="WallLights" index="23" unique_id=468370571]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_003" parent="WallLights" index="24" unique_id=1779173927]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_004" parent="WallLights" index="25" unique_id=1337352825]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_005" parent="WallLights" index="26" unique_id=248019089]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_006" parent="WallLights" index="27" unique_id=1603136214]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_007" parent="WallLights" index="28" unique_id=420120399]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_008" parent="WallLights" index="29" unique_id=208638036]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_009" parent="WallLights" index="30" unique_id=1295792540]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_010" parent="WallLights" index="31" unique_id=1860037712]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_011" parent="WallLights" index="32" unique_id=56236719]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_012" parent="WallLights" index="33" unique_id=942767999]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_013" parent="WallLights" index="34" unique_id=1285746312]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_014" parent="WallLights" index="35" unique_id=493518009]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_015" parent="WallLights" index="36" unique_id=375312299]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_016" parent="WallLights" index="37" unique_id=2060013635]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_017" parent="WallLights" index="38" unique_id=2140405694]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_018" parent="WallLights" index="39" unique_id=1291690856]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_019" parent="WallLights" index="40" unique_id=1769238116]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_020" parent="WallLights" index="41" unique_id=871277384]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_021" parent="WallLights" index="42" unique_id=1795236923]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_022" parent="WallLights" index="43" unique_id=2094817648]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_023" parent="WallLights" index="44" unique_id=556105486]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="WallLight_024" parent="WallLights" index="45" unique_id=1610645681]
+surface_material_override/0 = ExtResource("30_i1evu")
+
+[node name="TimeMachine_OuterPart" parent="." unique_id=959226808 instance=ExtResource("31_k0cdd")]
+
+[node name="Shell_baked" parent="TimeMachine_OuterPart" index="0" unique_id=1331003969]
+surface_material_override/0 = ExtResource("32_fcsa5")
+
+[node name="hinges_baked" parent="TimeMachine_OuterPart" index="1" unique_id=1458577873]
+surface_material_override/0 = ExtResource("32_fcsa5")
+
+[node name="Door_baked" parent="TimeMachine_OuterPart/Hinge(Door)_001" parent_id_path=PackedInt32Array(959226808, 1567433287) index="0" unique_id=2028953536]
+surface_material_override/0 = ExtResource("32_fcsa5")
+
+[node name="TimeMachine_Inside" parent="TimeMachine_OuterPart" unique_id=1245632538 instance=ExtResource("33_ieywk")]
+
+[node name="Buttons_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="0" unique_id=876882300]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cylinder_002_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="1" unique_id=1630663553]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Buttons_001_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="2" unique_id=1934644607]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cylinder_003_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="3" unique_id=958212805]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Calculator_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="4" unique_id=1037873435]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cube_003_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="5" unique_id=1084260494]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cube_005_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="6" unique_id=1336311728]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Capsule_006_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="7" unique_id=848514799]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cube_002_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="8" unique_id=723341158]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cylinder_007_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="9" unique_id=1235841677]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cylinder_008_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="10" unique_id=289431149]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cylinder_009_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="11" unique_id=1649076919]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cylinder_010_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="12" unique_id=1219363381]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cylinder_011_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="13" unique_id=1551981859]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cylinder_012_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="14" unique_id=566519335]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Cylinder_013_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="15" unique_id=782693808]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="display_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="16" unique_id=1739357356]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="HeadDisplay_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="17" unique_id=1731506632]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Lever_002_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="18" unique_id=1914880241]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="lever_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="19" unique_id=1489586898]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="Seat_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="20" unique_id=719907394]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="BigPanel_baked" parent="TimeMachine_OuterPart/TimeMachine_Inside" index="21" unique_id=451656163]
+surface_material_override/0 = ExtResource("34_j81gr")
+
+[node name="TimeMachine_Cables" parent="TimeMachine_OuterPart/TimeMachine_Inside" unique_id=890250662 instance=ExtResource("35_vyxd1")]
 
 [editable path="Wall"]
 [editable path="Wall/Pult"]
@@ -259,3 +500,7 @@ surface_material_override/0 = ExtResource("26_lmg6v")
 [editable path="Furniture"]
 [editable path="Table2"]
 [editable path="Tv"]
+[editable path="CeilingLights"]
+[editable path="WallLights"]
+[editable path="TimeMachine_OuterPart"]
+[editable path="TimeMachine_OuterPart/TimeMachine_Inside"]
